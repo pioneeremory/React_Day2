@@ -1,0 +1,90 @@
+.list-item {
+  position: relative;
+  cursor: pointer;
+  padding: 8px;
+}
+
+.list-item:hover::after {
+  content: attr(data-tooltip); 
+  position: absolute;
+  bottom: 100%;
+  left: 50%;
+  transform: translateX(-50%);
+  background: #333;
+  color: white;
+  padding: 5px 10px;
+  border-radius: 4px;
+  font-size: 12px;
+  white-space: nowrap;
+  z-index: 10;
+}
+
+body {
+  background-color: #f5f1e6; 
+  font-family: Arial;
+  color: #333;
+  line-height: 1.6;
+  display: flex;
+  justify-content: center;
+}
+
+.AddItemButton {
+  background-color: #f78e6b; 
+  margin-left: 10px;
+}
+
+h1 {
+  font-family: "Times New Roman";
+  color: candysboro;
+}
+
+.dynamic-list {
+  column-width: 140px; 
+  /* Or use this to force exactly 2 columns once the list is long */
+  /* column-count: 2;  */
+  gap: 20px;
+  list-style: none;
+  padding: 0;
+}
+
+.list-item {
+  break-inside: avoid; 
+  padding: 10px;
+  border-bottom: 1px solid #eee;
+}
+
+
+
+/* .container {
+  text-align: left;
+  max-width: 800px;
+  margin: 0 auto;
+  padding: 40px;
+}
+
+.header {
+  text-align: center;
+}
+
+.logo {
+  width: 240px; 
+}
+
+h1 {
+  font-family: "Times New Roman";
+  margin-top: 20px;
+  padding: 0%;
+  margin: 0;
+}
+
+h2 {
+  color: #d35400; 
+  font-size: 1.2rem;
+  margin-bottom: 5px;
+}
+
+.divider {
+  border: 0;
+  margin-top: 0;
+  border-top: 1px solid #3498db; 
+} */ */
